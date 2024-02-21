@@ -2,7 +2,7 @@
 
 ![banner](https://github.com/cloudlink-omega/cl5/assets/12957745/8995679f-450d-49e7-a26d-0f0267a87828)
 
-These blocks are used for connecting to players. It can be used independently of the CLΩ service.
+These blocks are used for implementing the CL5 protocol.
 
 ## Loading the CL5 Extension
 1. Download the latest copy of the extension from this repo.
