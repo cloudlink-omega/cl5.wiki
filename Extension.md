@@ -33,7 +33,7 @@ Upon successful connection, the output of this reporter block will turn `true`:
 ![connect success reporter](https://github.com/cloudlink-omega/cl5/assets/12957745/a66e07dc-512b-4985-aa64-740996c6925a)
 
 # Authenticating your session
-As a required security measure, CL5 mandates using a session token. Before you can host/join a lobby, you must use this block. This block will temporarily block your code, and will resume execution upon completion.
+Before you can host/join a lobby, you must use this block. This block will temporarily block your code, and will resume execution upon completion.
 
 This can be used with the [CLΩ Extension's `My Session Token` block.](https://github.com/cloudlink-omega/extension/wiki/Extension/_edit#login--getting-a-session-token)
 
