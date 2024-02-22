@@ -35,7 +35,7 @@ Upon successful connection, the output of this reporter block will turn `true`:
 # Authenticating your session
 Before you can host/join a lobby, you must use this block. This block will temporarily block your code, and will resume execution upon completion.
 
-This can be used with the [CLΩ Extension's `My Session Token` block.](https://github.com/cloudlink-omega/extension/wiki/Extension/_edit#login--getting-a-session-token)
+This can be used with the [CLΩ Extension's `My Session Token` block.](https://github.com/cloudlink-omega/extension/wiki/Extension#login--getting-a-session-token)
 
 ![authenticate with token block](https://github.com/cloudlink-omega/cl5/assets/12957745/c9f03358-9120-4769-ab7e-e343db8709d6)
 
