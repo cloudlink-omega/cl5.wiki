@@ -165,3 +165,5 @@ To create a broadcast networked list, use this block:
 To create a private networked list, use this block instead:
 
 ![create private networked list block](https://github.com/cloudlink-omega/cl5/assets/12957745/f70034af-9d51-45bb-ac8d-ba58b9294f9e)
+
+> TODO: maybe the lists should automatically update when changes are detected?
