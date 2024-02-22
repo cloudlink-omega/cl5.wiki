@@ -146,3 +146,22 @@ When a private message is received, this event hat will fire:
 The value of the private message can be read via this reporter block:
 
 ![private message reporter](https://github.com/cloudlink-omega/cl5/assets/12957745/a69fc07c-be1e-4b50-8c55-1cad09e61b03)
+
+# Networked lists
+To keep things short and simple: Scratch is slow as hell. Even with TurboWarp, it is not well suited for fast, asynchronous events. Sending lots of messages at a time and relying on event hats can lead to dropped messages. To combat this, CL5 implements support for sending/receiving lists. These are called "networked lists".
+
+There are two kinds of networked lists: **Broadcast networked list**, and **Private networked list**. Like their names imply, one can be sent to all peers at once, while the other sends to a single peer. Similar to their single-message variants, private networked lists are encrypted by default.
+
+Before sending/receiving networked lists, you must define them accordingly. A networked list can be bound to any global or private list in Scratch 3. 
+
+**Be aware that you must manage your lists accordingly, as the extension cannot autodetect deletions.**
+
+**Also be aware that the extension is NOT compatible with lists created by the `Runtime variables` extension.**
+
+To create a broadcast networked list, use this block:
+
+![create broadcast networked list block](https://github.com/cloudlink-omega/cl5/assets/12957745/31e3af29-2513-4529-9825-7466fc8f935c)
+
+To create a private networked list, use this block instead:
+
+![create private networked list block](https://github.com/cloudlink-omega/cl5/assets/12957745/f70034af-9d51-45bb-ac8d-ba58b9294f9e)
