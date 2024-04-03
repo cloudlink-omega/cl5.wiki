@@ -188,6 +188,48 @@ This message is sent to all clients, regardless of being part of the lobby or no
 }
 ```
 
+### `LOBBY_LIST`
+This command will generate a list of all open public lobbies for joining. The payload contents will be an array of strings.
+
+*Request*
+```js
+{
+	opcode: "LOBBY_LIST"
+}
+```
+
+*Response*
+```js
+{
+	opcode: "LOBBY_LIST",
+	payload: [...string]
+}
+```
+
+### `LOBBY_INFO`
+This command will get info about a public lobby before joining.
+
+*Request*
+```js
+{
+	opcode: "LOBBY_INFO",
+	payload: string, // Public lobby ID
+}
+```
+
+*Response*
+```js
+{
+	opcode: "LOBBY_INFO",
+	payload: {
+		lobby_host_id: string,
+		lobby_host_username: string,
+		max_peers: int,
+		current_peers: int,
+	}
+}
+```
+
 ## Opcodes
 `opcode` is a string that represents one of the following message states:
 
@@ -216,6 +258,8 @@ This message is sent to all clients, regardless of being part of the lobby or no
 | MAKE_OFFER | Relay an SDP offer from host to peer. |
 | MAKE_ANSWER | Relay an SDP answer from peer to host. |
 | ICE | Relay ICE candidates to/from peer/host. |
+| LOBBY_LIST | Request a copy of / response containing a list of all public lobbies. |
+| LOBBY_INFO | Retrieve / response info about a public lobby. |
 | LOBBY_EXISTS | Cannot create lobby because it already exists. |
 | LOBBY_NOTFOUND | Cannot join lobby because it does not exist. |
 | LOBBY_FULL | Cannot join lobby because it is currently full. |
