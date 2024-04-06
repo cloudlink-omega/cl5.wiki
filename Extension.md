@@ -5,7 +5,7 @@
 These blocks are used for implementing the CL5 protocol.
 
 ## Loading the CL5 Extension
-1. Download the latest copy of the extension from this repo.
+1. Download the latest copy of the extension [here](https://github.com/cloudlink-omega/cl5/blob/main/dist/index.global.formatted.js).
 2. Open [Turbowarp Editor.](https://turbowarp.org/editor) (**Turbowarp Desktop is currently NOT supported**)
 3. Open the Extensions menu:
 
