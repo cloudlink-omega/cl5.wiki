@@ -1,1 +1,1 @@
-Please refer to https://github.com/cloudlink-omega/backend/wiki/Signaling-&-Opcodes-Documentation.
+Please refer to [backend/wiki/signaling-&-opcodes-documentation](https://github.com/cloudlink-omega/backend/wiki/Signaling-&-Opcodes-Documentation).
