@@ -1,1 +1,0 @@
-Please refer to [backend/wiki/in-band](https://github.com/cloudlink-omega/backend/wiki/In%E2%80%90band).
